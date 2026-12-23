@@ -96,12 +96,7 @@ export default function ContactForm() {
 
   return (
     <form noValidate onSubmit={submit} className="space-y-6">
-      {!configured && (
-        <p role="note" className="rounded-md border-2 border-dashed border-[#9A6B00] bg-[#FFF6DF] p-4 text-[0.95rem]">
-          <strong>Form setup still required.</strong> This form is not connected to an inbox yet, so it cannot send. Set <code>VITE_FORM_ENDPOINT</code> to switch it on.
-          {whatsappLink && <> In the meantime, <a className="link" href={whatsappLink}>message us on WhatsApp</a>.</>}
-        </p>
-      )}
+      
       <div className="grid gap-6 sm:grid-cols-2">
         {input('name', 'Full name', 'text', 'name')}
         {input('business', 'Business name', 'text', 'organization')}
